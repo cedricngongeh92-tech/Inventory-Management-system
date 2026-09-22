@@ -1,0 +1,353 @@
+/* Professional hospital-pharmacy theme for Centre Medical Eliakim. */
+
+QMainWindow,
+QWidget#mainRoot,
+QStackedWidget#contentStack,
+QWidget#dashboardContent,
+QWidget#modulePage {
+    background: #f3f7fa;
+    color: #1f2937;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 13px;
+}
+
+QFrame#sidebar {
+    background: #08629b;
+    border: none;
+}
+
+QLabel#sidebarLogo {
+    background: #ffffff;
+    border-radius: 8px;
+    color: #4aac24;
+    font-size: 15px;
+    font-weight: 900;
+    min-height: 72px;
+    padding: 6px;
+}
+
+QLabel#sidebarTitle {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 800;
+    padding-bottom: 6px;
+}
+
+QLabel#userLabel {
+    color: #d7eef2;
+    font-size: 13px;
+    padding: 10px 0 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+QListWidget#menuList {
+    background: transparent;
+    border: none;
+    color: #e8f7f8;
+    font-size: 14px;
+    outline: none;
+    padding-top: 4px;
+}
+
+QListWidget#menuList::item {
+    border-radius: 8px;
+    margin: 3px 0;
+    padding: 11px 13px;
+}
+
+QListWidget#menuList::item:hover {
+    background: rgba(255, 255, 255, 0.11);
+}
+
+QListWidget#menuList::item:selected {
+    background: #4aac24;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+QPushButton#logoutButton {
+    background: #f8fafc;
+    border: 1px solid #d7e5e8;
+    border-radius: 8px;
+    color: #0f3d4a;
+    font-weight: 800;
+    padding: 11px;
+}
+
+QPushButton#logoutButton:hover {
+    background: #e7f4f5;
+}
+
+QLabel#dashboardTitle,
+QLabel#pageTitle {
+    color: #0f3d4a;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+QLabel#dashboardSubtitle,
+QLabel#pageMessage,
+QLabel#mutedText {
+    color: #617282;
+    font-size: 14px;
+}
+
+QLabel#versionFooter {
+    color: #718694;
+    font-size: 12px;
+    padding-top: 4px;
+}
+
+QFrame#summaryCard,
+QFrame#dashboardSection,
+QFrame#placeholderPanel,
+QFrame#inventoryPanel,
+QFrame#billingPanel,
+QFrame#salesHistoryPanel,
+QFrame#reportsPanel,
+QFrame#usersPanel,
+QFrame#adminPanel {
+    background: #ffffff;
+    border: 1px solid #d9e6eb;
+    border-radius: 8px;
+}
+
+QFrame#summaryCard {
+    border-top: 4px solid #4aac24;
+}
+
+QFrame#summaryCard[metric="today_sales_revenue"] {
+    border-top-color: #0f766e;
+}
+
+QFrame#summaryCard[metric="transactions_today"] {
+    border-top-color: #2563eb;
+}
+
+QFrame#summaryCard[metric="low_stock_medicines"] {
+    border-top-color: #d97706;
+}
+
+QFrame#summaryCard[metric="expired_medicines"] {
+    border-top-color: #dc2626;
+}
+
+QFrame#summaryCard[metric="near_expiry_medicines"] {
+    border-top-color: #ca8a04;
+}
+
+QTabWidget#adminTabs::pane {
+    border: none;
+}
+
+QTabBar::tab {
+    background: #edf7f8;
+    border: 1px solid #d4e7eb;
+    border-radius: 8px;
+    color: #0f3d4a;
+    font-weight: 700;
+    margin-right: 6px;
+    padding: 10px 15px;
+}
+
+QTabBar::tab:selected {
+    background: #4aac24;
+    color: #ffffff;
+}
+
+QLabel#summaryLabel {
+    color: #667887;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+QLabel#summaryValue {
+    color: #0f3d4a;
+    font-size: 26px;
+    font-weight: 900;
+}
+
+QLabel#sectionTitle,
+QLabel#placeholderTitle {
+    color: #0f3d4a;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+QLabel#alertItem {
+    background: #f8fbfc;
+    border: 1px solid #d9e6eb;
+    border-left: 4px solid #4aac24;
+    border-radius: 7px;
+    color: #334155;
+    padding: 10px 11px;
+}
+
+QLabel#alertItem[severity="low"] {
+    background: #fffbeb;
+    border-left-color: #d97706;
+}
+
+QLabel#alertItem[severity="expired"] {
+    background: #fff1f2;
+    border-left-color: #dc2626;
+}
+
+QLabel#alertItem[severity="near"] {
+    background: #fefce8;
+    border-left-color: #ca8a04;
+}
+
+QLabel#mutedText {
+    color: #617282;
+}
+
+QTableWidget#dataTable {
+    background: #ffffff;
+    alternate-background-color: #f7fbfc;
+    border: 1px solid #d9e6eb;
+    border-radius: 8px;
+    gridline-color: #e7eef2;
+    selection-background-color: #cceff0;
+    selection-color: #0f3d4a;
+}
+
+QTableWidget#dataTable::item {
+    padding: 8px;
+    border: none;
+}
+
+QHeaderView::section {
+    background: #edf7f8;
+    border: none;
+    border-bottom: 1px solid #d9e6eb;
+    color: #0f3d4a;
+    font-size: 12px;
+    font-weight: 800;
+    padding: 9px;
+}
+
+QScrollArea {
+    border: none;
+    background: transparent;
+}
+
+QLineEdit#inventorySearch,
+QLineEdit#billingSearch,
+QComboBox#inventoryFilter,
+QComboBox,
+QLineEdit,
+QSpinBox,
+QDoubleSpinBox,
+QDateEdit {
+    background: #ffffff;
+    border: 1px solid #c9d8df;
+    border-radius: 8px;
+    color: #1f2937;
+    min-height: 20px;
+    padding: 9px 11px;
+    selection-background-color: #4aac24;
+    selection-color: #ffffff;
+}
+
+QLineEdit:focus,
+QSpinBox:focus,
+QDoubleSpinBox:focus,
+QDateEdit:focus,
+QComboBox:focus {
+    border: 1px solid #08629b;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QPushButton#primaryButton {
+    background: #08629b;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 800;
+    min-height: 18px;
+    padding: 10px 14px;
+}
+
+QPushButton#primaryButton:hover {
+    background: #064d7b;
+}
+
+QPushButton#primaryButton:pressed {
+    background: #043a5e;
+}
+
+QPushButton#secondaryButton {
+    background: #edf7f8;
+    border: 1px solid #d4e7eb;
+    border-radius: 8px;
+    color: #0f3d4a;
+    font-weight: 800;
+    min-height: 18px;
+    padding: 10px 14px;
+}
+
+QPushButton#secondaryButton:hover {
+    background: #dff1f3;
+}
+
+QPushButton:disabled,
+QLineEdit:disabled,
+QComboBox:disabled,
+QSpinBox:disabled,
+QDoubleSpinBox:disabled,
+QDateEdit:disabled {
+    background: #eef2f4;
+    color: #94a3b8;
+    border-color: #d8e1e6;
+}
+
+QSplitter::handle {
+    background: #d9e6eb;
+}
+
+QLabel#grandTotal {
+    color: #0f766e;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+QLabel#receiptTitle {
+    color: #0f3d4a;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+QTextBrowser#receiptPreview {
+    background: #ffffff;
+    border: 1px solid #d9e6eb;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+QScrollBar:vertical {
+    background: #eef4f6;
+    border: none;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #b8cbd3;
+    border-radius: 5px;
+    min-height: 28px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #8fb0ba;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}

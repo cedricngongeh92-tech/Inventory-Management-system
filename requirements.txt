@@ -1,0 +1,6 @@
+PyQt6
+bcrypt
+openpyxl
+reportlab
+pytest
+pyinstaller
